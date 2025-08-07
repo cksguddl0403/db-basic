@@ -17,3 +17,4 @@
 - [실습 데이터 준비](https://www.notion.so/283fd55ecc7880648edad6b378f78ff8?pvs=21)
 - [조인이 필요한 이유](https://www.notion.so/283fd55ecc78806b9c85edd966138f7b?pvs=21)
 - [내부 조인 1](https://www.notion.so/1-283fd55ecc788096a36bc8eba57f330e?pvs=21)
+- [내부 조인 2](https://www.notion.so/2-283fd55ecc78808ca28edef611c32ce4?pvs=21)
