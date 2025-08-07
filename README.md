@@ -15,3 +15,4 @@
 ### [**2️⃣ 섹션 2 - 조인1: 내부 조인**](https://www.notion.so/Database-01_-1-27cfd55ecc78815c978bcb061f7d674c?pvs=21)
 
 - [실습 데이터 준비](https://www.notion.so/283fd55ecc7880648edad6b378f78ff8?pvs=21)
+- [조인이 필요한 이유](https://www.notion.so/283fd55ecc78806b9c85edd966138f7b?pvs=21)
