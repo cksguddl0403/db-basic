@@ -19,3 +19,4 @@
 - [내부 조인 1](https://www.notion.so/1-283fd55ecc788096a36bc8eba57f330e?pvs=21)
 - [내부 조인 2](https://www.notion.so/2-283fd55ecc78808ca28edef611c32ce4?pvs=21)
 - [내부 조인 3](https://www.notion.so/3-283fd55ecc78801b8e74e5138e52a68f?pvs=21)
+- [문제와 풀이](https://www.notion.so/283fd55ecc7880049364dfa0135fac87?pvs=21)
