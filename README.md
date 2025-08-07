@@ -1,0 +1,17 @@
+# DB 기본편 강의
+
+# **🌱 DABASE CORE BASIC**
+
+> 데이터베이스 기본편 강의를 들으며 매일 학습한 내용을 정리한 저장소입니다.
+각 강의의 자세한 내용은 Notion 링크에서 확인하실 수 있습니다.
+> 
+
+---
+
+## **📖 목차**
+
+---
+
+### [**2️⃣ 섹션 2 - 조인1: 내부 조인**](https://www.notion.so/Database-01_-1-27cfd55ecc78815c978bcb061f7d674c?pvs=21)
+
+- [실습 데이터 준비](https://www.notion.so/283fd55ecc7880648edad6b378f78ff8?pvs=21)
