@@ -29,3 +29,4 @@
 - [외부 조인 2](https://www.notion.so/2-283fd55ecc78807e89d8deeccd6e6de4?pvs=21)
 - [조인의 특징](https://www.notion.so/283fd55ecc788073bed2c8f9b273319d?pvs=21)
 - [셀프 조인](https://www.notion.so/283fd55ecc78801da005c235676e21a4?pvs=21)
+- [CROSS 조인](https://www.notion.so/CROSS-283fd55ecc78800880bddd864d25841f?pvs=21)
