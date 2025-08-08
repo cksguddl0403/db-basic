@@ -31,3 +31,4 @@
 - [셀프 조인](https://www.notion.so/283fd55ecc78801da005c235676e21a4?pvs=21)
 - [CROSS 조인](https://www.notion.so/CROSS-283fd55ecc78800880bddd864d25841f?pvs=21)
 - [조인 종합 실습](https://www.notion.so/283fd55ecc78805c9280c87c256722fa?pvs=21)
+- [문제와 풀이 1](https://www.notion.so/1-283fd55ecc7880c385e5ecb345fbfc20?pvs=21)
