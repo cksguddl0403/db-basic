@@ -20,3 +20,9 @@
 - [내부 조인 2](https://www.notion.so/2-283fd55ecc78808ca28edef611c32ce4?pvs=21)
 - [내부 조인 3](https://www.notion.so/3-283fd55ecc78801b8e74e5138e52a68f?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc7880049364dfa0135fac87?pvs=21)
+
+---
+
+### [**3️⃣ 섹션 3 - 조인2: 외부 조인과 기타 조인**](https://www.notion.so/Database-02_-2-27cfd55ecc78819483e7f75da7b5a13e?pvs=21)
+
+- [외부 조인 1](https://www.notion.so/1-283fd55ecc788095979ae4951ab35e98?pvs=21)
