@@ -46,3 +46,4 @@
 - [상관 서브쿼리 2](https://www.notion.so/2-283fd55ecc7880cf8633cb900dfa05c4?pvs=21)
 - [SELECT 서브쿼리](https://www.notion.so/SELECT-283fd55ecc788009bb35e9b8f975800c?pvs=21)
 - [테이블 서브쿼리](https://www.notion.so/283fd55ecc78802b8040e766b72484a2?pvs=21)
+- [서브쿼리 vs JOIN](https://www.notion.so/vs-JOIN-283fd55ecc7880328755c972efa9225c?pvs=21)
