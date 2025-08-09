@@ -41,3 +41,4 @@
 - [서브쿼리 소개](https://www.notion.so/283fd55ecc788040b11ad2dfda522707?pvs=21)
 - [스칼라 서브쿼리](https://www.notion.so/283fd55ecc7880328160ff6e902e288a?pvs=21)
 - [다중 행 서브쿼리](https://www.notion.so/283fd55ecc7880ba94e6ff23c97845cd?pvs=21)
+- [다중 컬럼 서브쿼리](https://www.notion.so/283fd55ecc7880ac8d09e1412cb032d1?pvs=21)
