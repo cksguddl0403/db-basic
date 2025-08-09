@@ -39,3 +39,4 @@
 ### [**4️⃣ 섹션 4 - 서브쿼리**](https://www.notion.so/Database-03_-27cfd55ecc788159bebdd5705d40b53e?pvs=21)
 
 - [서브쿼리 소개](https://www.notion.so/283fd55ecc788040b11ad2dfda522707?pvs=21)
+- [스칼라 서브쿼리](https://www.notion.so/283fd55ecc7880328160ff6e902e288a?pvs=21)
