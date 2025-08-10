@@ -54,3 +54,4 @@
 ### [**5️⃣ 섹션 5 - UNION**](https://www.notion.so/Database-04_UNION-27cfd55ecc7881ae98b1d90496fc613b?pvs=21)
 
 - [UNION](https://www.notion.so/UNION-283fd55ecc788082bd98da7bfa5c93a3?pvs=21)
+- [UNION ALL](https://www.notion.so/UNION-ALL-283fd55ecc78802ab84fc860a4f4e5d0?pvs=21)
