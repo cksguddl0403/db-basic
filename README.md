@@ -48,3 +48,9 @@
 - [테이블 서브쿼리](https://www.notion.so/283fd55ecc78802b8040e766b72484a2?pvs=21)
 - [서브쿼리 vs JOIN](https://www.notion.so/vs-JOIN-283fd55ecc7880328755c972efa9225c?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc7880ae9decfe8291d72629?pvs=21)
+
+---
+
+### [**5️⃣ 섹션 5 - UNION**](https://www.notion.so/Database-04_UNION-27cfd55ecc7881ae98b1d90496fc613b?pvs=21)
+
+- [UNION](https://www.notion.so/UNION-283fd55ecc788082bd98da7bfa5c93a3?pvs=21)
