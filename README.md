@@ -63,3 +63,4 @@
 ### [**6️⃣ 섹션 6 - CASE 문**](https://www.notion.so/Database-05_CASE-27cfd55ecc7881629877ee7e91a424df?pvs=21)
 
 - [CASE 문 기본 1](https://www.notion.so/CASE-1-283fd55ecc78800cb03bcfe84a8bcab0?pvs=21)
+- [CASE 문 기본 2](https://www.notion.so/CASE-2-283fd55ecc7880289201eddbce8794dd?pvs=21)
