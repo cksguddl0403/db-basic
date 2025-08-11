@@ -67,3 +67,4 @@
 - [CASE 문 - 그룹핑](https://www.notion.so/CASE-283fd55ecc7880429c2de32dff5f265d?pvs=21)
 - [CASE 문 - 조건부 집계 1](https://www.notion.so/CASE-1-283fd55ecc7880acaf34f71e406fae34?pvs=21)
 - [CASE 문 - 조건부 집계 2](https://www.notion.so/CASE-2-283fd55ecc788001a857d274231fd6f6?pvs=21)
+- [문제와 풀이](https://www.notion.so/283fd55ecc788065b6b9dd65b15da707?pvs=21)
