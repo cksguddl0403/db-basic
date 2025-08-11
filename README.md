@@ -57,3 +57,9 @@
 - [UNION ALL](https://www.notion.so/UNION-ALL-283fd55ecc78802ab84fc860a4f4e5d0?pvs=21)
 - [UNION 정렬](https://www.notion.so/UNION-283fd55ecc7880618f91f4b570d4ea6f?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc78804abb82dfb2af053105?pvs=21)
+
+---
+
+### [**6️⃣ 섹션 6 - CASE 문**](https://www.notion.so/Database-05_CASE-27cfd55ecc7881629877ee7e91a424df?pvs=21)
+
+- [CASE 문 기본 1](https://www.notion.so/CASE-1-283fd55ecc78800cb03bcfe84a8bcab0?pvs=21)
