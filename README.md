@@ -76,3 +76,4 @@
 - [뷰(View) 소개](https://www.notion.so/View-283fd55ecc7880f9951ef74da21cb86c?pvs=21)
 - [뷰 생성, 조회, 수정, 삭제](https://www.notion.so/283fd55ecc7880d3bebcf27e81ca816c?pvs=21)
 - [뷰의 장점과 단점](https://www.notion.so/283fd55ecc7880f08c1fefc7ad470c7d?pvs=21)
+- [문제와 풀이](https://www.notion.so/283fd55ecc78807f9cf1c80bf1f823df?pvs=21)
