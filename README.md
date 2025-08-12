@@ -68,3 +68,9 @@
 - [CASE 문 - 조건부 집계 1](https://www.notion.so/CASE-1-283fd55ecc7880acaf34f71e406fae34?pvs=21)
 - [CASE 문 - 조건부 집계 2](https://www.notion.so/CASE-2-283fd55ecc788001a857d274231fd6f6?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc788065b6b9dd65b15da707?pvs=21)
+
+---
+
+### [**7️⃣ 섹션 7 - 뷰(View)**](https://www.notion.so/Database-06_-View-27cfd55ecc78812cbabffc4c4debf4d4?pvs=21)
+
+- [뷰(View) 소개](https://www.notion.so/View-283fd55ecc7880f9951ef74da21cb86c?pvs=21)
