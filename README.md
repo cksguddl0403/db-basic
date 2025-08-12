@@ -74,3 +74,4 @@
 ### [**7️⃣ 섹션 7 - 뷰(View)**](https://www.notion.so/Database-06_-View-27cfd55ecc78812cbabffc4c4debf4d4?pvs=21)
 
 - [뷰(View) 소개](https://www.notion.so/View-283fd55ecc7880f9951ef74da21cb86c?pvs=21)
+- [뷰 생성, 조회, 수정, 삭제](https://www.notion.so/283fd55ecc7880d3bebcf27e81ca816c?pvs=21)
