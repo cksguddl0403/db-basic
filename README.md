@@ -77,3 +77,9 @@
 - [뷰 생성, 조회, 수정, 삭제](https://www.notion.so/283fd55ecc7880d3bebcf27e81ca816c?pvs=21)
 - [뷰의 장점과 단점](https://www.notion.so/283fd55ecc7880f08c1fefc7ad470c7d?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc78807f9cf1c80bf1f823df?pvs=21)
+
+---
+
+### [**8️⃣ 섹션 8 - 인덱스 1**](https://www.notion.so/Database-07_-1-27cfd55ecc78819f8ee9f9863a6c1864?pvs=21)
+
+- [인덱스를 위한 샘플 데이터](https://www.notion.so/283fd55ecc788019b66fce40f77cb62f?pvs=21)
