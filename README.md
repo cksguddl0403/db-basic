@@ -87,3 +87,4 @@
 - [인덱스 소개](https://www.notion.so/283fd55ecc78808c9e27fcc6bd06da0b?pvs=21)
 - [트리 자료 구조](https://www.notion.so/283fd55ecc7880918be2ec18d1e1e9f9?pvs=21)
 - [인덱스 생성, 조회, 삭제](https://www.notion.so/283fd55ecc7880d1858efaeb362800eb?pvs=21)
+- [인덱스와 동등 비교](https://www.notion.so/283fd55ecc7880448fecf4f78a6d79b5?pvs=21)
