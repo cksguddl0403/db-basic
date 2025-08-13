@@ -83,3 +83,4 @@
 ### [**8️⃣ 섹션 8 - 인덱스 1**](https://www.notion.so/Database-07_-1-27cfd55ecc78819f8ee9f9863a6c1864?pvs=21)
 
 - [인덱스를 위한 샘플 데이터](https://www.notion.so/283fd55ecc788019b66fce40f77cb62f?pvs=21)
+- [인덱스가 필요한 이유](https://www.notion.so/283fd55ecc78800f9cb5f7fa9f722402?pvs=21)
