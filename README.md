@@ -85,3 +85,4 @@
 - [인덱스를 위한 샘플 데이터](https://www.notion.so/283fd55ecc788019b66fce40f77cb62f?pvs=21)
 - [인덱스가 필요한 이유](https://www.notion.so/283fd55ecc78800f9cb5f7fa9f722402?pvs=21)
 - [인덱스 소개](https://www.notion.so/283fd55ecc78808c9e27fcc6bd06da0b?pvs=21)
+- [트리 자료 구조](https://www.notion.so/283fd55ecc7880918be2ec18d1e1e9f9?pvs=21)
