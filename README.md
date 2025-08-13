@@ -89,3 +89,4 @@
 - [인덱스 생성, 조회, 삭제](https://www.notion.so/283fd55ecc7880d1858efaeb362800eb?pvs=21)
 - [인덱스와 동등 비교](https://www.notion.so/283fd55ecc7880448fecf4f78a6d79b5?pvs=21)
 - [인덱스와 범위 검색](https://www.notion.so/283fd55ecc7880438047d559a671311a?pvs=21)
+- [인덱스와 LIKE 범위 검색](https://www.notion.so/LIKE-283fd55ecc78804fa199d7b23c178bb1?pvs=21)
