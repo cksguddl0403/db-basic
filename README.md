@@ -100,3 +100,4 @@
 - [커버링 인덱스](https://www.notion.so/283fd55ecc7880499c82f58caf5ed05f?pvs=21)
 - [복합 인덱스 1](https://www.notion.so/1-283fd55ecc78805cb41ee1c911ce3eff?pvs=21)
 - [복합 인덱스 2](https://www.notion.so/2-283fd55ecc788013bc55d92dd93f209b?pvs=21)
+- [복합 인덱스 3](https://www.notion.so/3-283fd55ecc788079ae3af65047e18237?pvs=21)
