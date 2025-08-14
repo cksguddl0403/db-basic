@@ -97,3 +97,4 @@
 ### [**9️⃣ 섹션 9 - 인덱스 2**](https://www.notion.so/Database-08_-2-27cfd55ecc78813cae36f505847ed0a0?pvs=21)
 
 - [옵티마이저와 인덱스 선택](https://www.notion.so/283fd55ecc7880e3b2faeb0ba1494885?pvs=21)
+- [커버링 인덱스](https://www.notion.so/283fd55ecc7880499c82f58caf5ed05f?pvs=21)
