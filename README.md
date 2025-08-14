@@ -103,3 +103,4 @@
 - [복합 인덱스 3](https://www.notion.so/3-283fd55ecc788079ae3af65047e18237?pvs=21)
 - [복합 인덱스 정리](https://www.notion.so/283fd55ecc788007bcf9ff9b23dd58b2?pvs=21)
 - [인덱스 설계 가이드라인](https://www.notion.so/283fd55ecc7880dc8c82dd7c03b64dcb?pvs=21)
+- [인덱스의 단점과 주의사항](https://www.notion.so/283fd55ecc78809db669f7febd2a56f2?pvs=21)
