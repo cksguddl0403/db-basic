@@ -91,3 +91,9 @@
 - [인덱스와 범위 검색](https://www.notion.so/283fd55ecc7880438047d559a671311a?pvs=21)
 - [인덱스와 LIKE 범위 검색](https://www.notion.so/LIKE-283fd55ecc78804fa199d7b23c178bb1?pvs=21)
 - [인덱스와 정렬](https://www.notion.so/283fd55ecc7880efa0b3d24ff411fde0?pvs=21)
+
+---
+
+### [**9️⃣ 섹션 9 - 인덱스 2**](https://www.notion.so/Database-08_-2-27cfd55ecc78813cae36f505847ed0a0?pvs=21)
+
+- [옵티마이저와 인덱스 선택](https://www.notion.so/283fd55ecc7880e3b2faeb0ba1494885?pvs=21)
