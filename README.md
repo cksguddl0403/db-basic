@@ -105,3 +105,9 @@
 - [인덱스 설계 가이드라인](https://www.notion.so/283fd55ecc7880dc8c82dd7c03b64dcb?pvs=21)
 - [인덱스의 단점과 주의사항](https://www.notion.so/283fd55ecc78809db669f7febd2a56f2?pvs=21)
 - [문제와 풀이](https://www.notion.so/283fd55ecc7880d98910d48c9d5ef72f?pvs=21)
+
+---
+
+### [**🔟 섹션 10 - 데이터 무결성**](https://www.notion.so/Database-09_-27cfd55ecc788105ad85f23a1ddc6e4a?pvs=21)
+
+- [데이터 무결성이 중요한 이유](https://www.notion.so/283fd55ecc788078a66cdff657bfc8e7?pvs=21)
