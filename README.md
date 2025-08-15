@@ -111,3 +111,4 @@
 ### [**🔟 섹션 10 - 데이터 무결성**](https://www.notion.so/Database-09_-27cfd55ecc788105ad85f23a1ddc6e4a?pvs=21)
 
 - [데이터 무결성이 중요한 이유](https://www.notion.so/283fd55ecc788078a66cdff657bfc8e7?pvs=21)
+- [기본 제약 조건](https://www.notion.so/283fd55ecc788073a764c1b4a85972df?pvs=21)
