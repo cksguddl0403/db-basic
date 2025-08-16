@@ -114,3 +114,9 @@
 - [기본 제약 조건](https://www.notion.so/283fd55ecc788073a764c1b4a85972df?pvs=21)
 - [외래 키 제약 조건](https://www.notion.so/283fd55ecc7880d3836fcdf8e2920964?pvs=21)
 - [CHECK 제약 조건](https://www.notion.so/CHECK-283fd55ecc7880b885b3ed68fd9e4948?pvs=21)
+
+---
+
+### [1️⃣1️⃣ 섹션 11 - 트랜잭션](https://www.notion.so/Database-10_-27cfd55ecc7881518325ecf5e98128dc?pvs=21)
+
+- [트랜잭션이 필요한 이유](https://www.notion.so/283fd55ecc7880449070efaf20e88f3c?pvs=21)
