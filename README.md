@@ -120,3 +120,4 @@
 ### [1️⃣1️⃣ 섹션 11 - 트랜잭션](https://www.notion.so/Database-10_-27cfd55ecc7881518325ecf5e98128dc?pvs=21)
 
 - [트랜잭션이 필요한 이유](https://www.notion.so/283fd55ecc7880449070efaf20e88f3c?pvs=21)
+- [커밋, 롤백](https://www.notion.so/283fd55ecc7880e5a3e7d70e2fcb1e12?pvs=21)
