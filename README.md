@@ -129,3 +129,4 @@
 ### [1️⃣2️⃣ 섹션 12 - 데이터 저장 프로시저, 함수, 트리거](https://www.notion.so/Database-11_-27cfd55ecc7881c884c6ca87b88d42db?pvs=21)
 
 - [프로시저, 함수, 트리거 - 소개](https://www.notion.so/283fd55ecc78804a918cc82e503c0d85?pvs=21)
+- [프로시저, 함수, 트리거 - 실습](https://www.notion.so/283fd55ecc7880d28a24e08d5a807dd0?pvs=21)
