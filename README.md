@@ -130,3 +130,4 @@
 
 - [프로시저, 함수, 트리거 - 소개](https://www.notion.so/283fd55ecc78804a918cc82e503c0d85?pvs=21)
 - [프로시저, 함수, 트리거 - 실습](https://www.notion.so/283fd55ecc7880d28a24e08d5a807dd0?pvs=21)
+- [데이터베이스 로직의 함정과 현대적 대안](https://www.notion.so/283fd55ecc788014816bd4ddb50947d6?pvs=21)
