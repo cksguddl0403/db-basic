@@ -123,3 +123,9 @@
 - [커밋, 롤백](https://www.notion.so/283fd55ecc7880e5a3e7d70e2fcb1e12?pvs=21)
 - [트랜잭션의 ACID 속성](https://www.notion.so/ACID-283fd55ecc7880f48f56c23ef5f80bdf?pvs=21)
 - [트랜잭션 격리 수준](https://www.notion.so/283fd55ecc7880b5ae80c5aff538a115?pvs=21)
+
+---
+
+### [1️⃣2️⃣ 섹션 12 - 데이터 저장 프로시저, 함수, 트리거](https://www.notion.so/Database-11_-27cfd55ecc7881c884c6ca87b88d42db?pvs=21)
+
+- [프로시저, 함수, 트리거 - 소개](https://www.notion.so/283fd55ecc78804a918cc82e503c0d85?pvs=21)
